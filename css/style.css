@@ -1,34 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background: #111;
-  color: #0f0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #2c2c3e);
+}
+
+.alarm-container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 320px;
   text-align: center;
-  padding-top: 50px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.title {
+  color: #fff;
+  margin-bottom: 20px;
 }
 
 .clock {
-  font-size: 60px;
+  font-size: 40px;
+  color: #00ffd5;
   margin-bottom: 20px;
 }
 
 input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 20px;
   font-size: 18px;
-  padding: 8px;
-  margin: 10px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
 }
 
 button {
-  font-size: 18px;
-  padding: 8px 15px;
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
   cursor: pointer;
 }
 
-.message {
-  font-size: 40px;
-  margin-top: 30px;
-  color: red;
+.set {
+  background: #00ffd5;
+}
+.clear {
+  background: #ff4d6d;
+  color: white;
 }
 
-.hidden {
-  display: none;
+.snooze {
+  margin-top: 10px;
+  width: 100%;
+  background: #ffd166;
+}
+
+.status {
+  margin-top: 15px;
+  color: #ccc;
 }

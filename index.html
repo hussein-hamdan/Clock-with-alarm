@@ -3,19 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="stylesheet" href="./css/style.css" />
-    <title>Alarm Clock</title>
+    <title>Alarm</title>
   </head>
+
   <body>
-    <div class="clock" id="clock">00::00::00</div>
+    <div class="alarm-container">
+      <h1 class="title">⏰ Alarm</h1>
 
-    <input type="time" id="alarmTime" />
-    <button onclick="setAlarm()">Set Alarm</button>
+      <div class="clock" id="clock">00:00:00</div>
 
-    <div class="message hidden" id="message">WAKE UP!</div>
-    <br />
-    <button class="hidden" id="snoozeBtn" onclick="snooze()">
-      Snooze 2 min
-    </button>
+      <input type="time" id="alarmTime" />
+
+      <div class="buttons">
+        <button class="set" id="setBtn">Set</button>
+        <button class="clear" id="clearBtn">Clear</button>
+      </div>
+
+      <button class="snooze" id="snoozeBtn">😴 Snooze 2 min</button>
+
+      <div class="status" id="status"></div>
+    </div>
+
+    <!-- Alarm Sound -->
+    <audio id="sound" loop>
+      <source src="./audio/mixkit-classic-alarm-995.wav" />
+    </audio>
     <script src="./js/main.js"></script>
   </body>
 </html>
